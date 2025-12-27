@@ -1,0 +1,20 @@
+/* Styles for Gmail integration */
+
+.read-tracker-btn {
+  transition: all 0.2s ease;
+}
+
+.read-tracker-btn:hover {
+  background: #e8f0fe !important;
+}
+
+.read-tracker-btn input[type="checkbox"] {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
+
+.read-tracker-btn label {
+  font-family: 'Google Sans', Roboto, Arial, sans-serif;
+  color: #5f6368;
+}
